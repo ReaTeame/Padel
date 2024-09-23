@@ -1,4 +1,4 @@
-# alianza
+# CapsNetsLASeg
 
 Having trouble installing google tag manager?  Even worse, tracking pageviews not working because you are awesome enough to have a single page application?  Hopefully this package helps you with this problem.
 
